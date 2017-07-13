@@ -1,1 +1,1 @@
-Welcome to the awareness wiki!
+Hi there. You're probably looking for the [Awareness Documentation pages](./Awareness-Documentation).
