@@ -1,7 +1,6 @@
 You've found the Awareness documentation pages. Right now they're still under construction, but we plan to have a lot of interesting information and tips published here very soon. ;)
 
 <br />
-<br />
 
 # Contents
 
