@@ -24,5 +24,5 @@ You've found the Awareness documentation pages. Right now they're still under co
   * [Ideology](./Awareness-Protocol:-Ideology)
   * [Data Unit Format](./Awareness-Protocol:-Data-Unit-Format)
   * [Data Unit Types](./Awareness-Protocol:-Data-Unit-Types)
-  * [Practical Usage and Implementation](./Awareness-Protocol:-Practical-Usage-ang-Implementation)
+  * [Practical Usage and Implementation](./Awareness-Protocol:-Practical-Usage-and-Implementation)
 
