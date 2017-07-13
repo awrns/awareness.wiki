@@ -1,1 +1,16 @@
 You've found the Awareness documentation pages. Right now they're still under construction, but we plan to have a lot of interesting information and tips published here very soon. ;)
+
+<br />
+<br />
+
+**Awareness Theory** - _An introduction to the reasoning and terminology behind the components of the Awareness system_
+  * [Data](../Awareness-Theory:-Data)
+  * [Component](../Awareness-Theory:-Component)
+  * [Operator](../Awareness-Theory:-Operator)
+  * [System Operation](../Awareness-Theory:-System-Operation)
+
+**Awareness API** - _Specific documentation and usage examples for the Awareness Python API_
+  * [Data](../Awareness-API:-Data)
+  * [Component](../Awareness-API:-Component)
+  * [Operator](../Awareness-API:-Operator)
+  * [System Operation](../Awareness-API:-System-Operation)
