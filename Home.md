@@ -10,15 +10,15 @@ You've found the Awareness documentation pages. Right now they're still under co
   * [System Operation](./Awareness-Theory:-System-Operation)
 
 **Awareness API** - _Specific documentation and usage examples for the Awareness Python API_
-  * [Data](./Awareness-API:-Data)
-  * [Component](./Awareness-API:-Component)
-  * [Operator](./Awareness-API:-Operator)
+  * [Data (awareness.data)](./Awareness-API:-Data)
+  * [Component (awareness.component)](./Awareness-API:-Component)
+  * [Operator (awareness.operator)](./Awareness-API:-Operator)
   * [System Operation](./Awareness-API:-System-Operation)
 
 **Advanced Software Configuration** - _A guide to extending and customizing the low-level functionality of Awareness to fit your platform_
-  * [Backend](./Advanced-Software-Configuration:-Backend)
-  * [Protocol](./Advanced-Software-Configuration:-Protocol)
-  * [Algorithm](./Advanced-Software-Configuration:-Algorithm)
+  * [Backend (awareness.backend)](./Advanced-Software-Configuration:-Backend)
+  * [Protocol (awareness.protocol)](./Advanced-Software-Configuration:-Protocol)
+  * [Algorithm (awareness.algorithm)](./Advanced-Software-Configuration:-Algorithm)
 
 **(Appendix) Awareness Protocol** - _An objective overview of the Awareness Protocol, which runs over TCP/IP_
   * [Ideology](./Awareness-Protocol:-Ideology)
