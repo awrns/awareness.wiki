@@ -14,3 +14,15 @@ You've found the Awareness documentation pages. Right now they're still under co
   * [Component](./Awareness-API:-Component)
   * [Operator](./Awareness-API:-Operator)
   * [System Operation](./Awareness-API:-System-Operation)
+
+**Advanced Software Configuration** - _A guide to extending and customizing the low-level functionality of Awareness to fit your platform_
+  * [Backend](./Advanced-Software-Configuration:-Backend)
+  * [Protocol](./Advanced-Software-Configuration:-Protocol)
+  * [Algorithm](./Advanced-Software-Configuration:-Algorithm)
+
+**(Appendix) Awareness Protocol** - _An objective overview of the Awareness Protocol, which runs over TCP/IP_
+  * [Ideology](./Awareness-Protocol:-Ideology)
+  * [Data Unit Format](./Awareness-Protocol:-Data-Unit-Format)
+  * [Data Unit Types](./Awareness-Protocol:-Data-Unit-Types)
+  * [Practical Usage and Implementation](./Awareness-Protocol:-Practical-Usage-ang-Implementation)
+
