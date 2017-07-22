@@ -18,7 +18,7 @@ You've found the Awareness Documentation pages. Right now they're still under co
 **Advanced Software Configuration** - _Extending and customizing the low-level functionality of Awareness to fit your platform_
   * [Backend (`awareness.backend`)](./Advanced-Software-Configuration:-Backend)
 
-**(Appendix A) Awareness Library Architecture** - _A more technical guide to all the modules and classes of the Awareness library_
+**Awareness Library Architecture** - _A more technical guide to all the modules and classes of the Awareness library_
   * [Data (`awareness.data`)](./Awareness-Architecture:-Data)
   * [Component (`awareness.component`)](./Awareness-Architecture:-Component)
   * [Operator (`awareness.operator`)](./Awareness-Architecture:-Operator)
@@ -28,7 +28,7 @@ You've found the Awareness Documentation pages. Right now they're still under co
   * [Misc (`awareness.misc`)](./Awareness-Architecture:-Misc)
   * [Exception (`awareness.exception`)](./Awareness-Architecture:-Exception)
 
-**(Appendix B) Awareness Protocol** - _An objective overview of the Awareness Protocol, which runs over TCP/IP_
+**Awareness Protocol** - _An objective overview of the Awareness Protocol, which runs over TCP/IP_
   * [Ideology](./Awareness-Protocol:-Ideology)
   * [Data Unit Specification](./Awareness-Protocol:-Data-Unit-Specification)
   * [Practical Usage and Implementation](./Awareness-Protocol:-Practical-Usage-and-Implementation)
