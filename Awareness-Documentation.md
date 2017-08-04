@@ -17,6 +17,7 @@ You've found the Awareness Documentation pages. Right now they're still under co
 
 **Advanced Software Configuration** - _Extending and customizing the low-level functionality of Awareness to fit your platform_
   * [Backend (`awareness.backend`)](./Advanced-Software-Configuration:-Backend)
+  * [Algorithm (`awareness.algorithm`)](./Advanced-Software-Configuration:-Algorithm)
 
 **Awareness Library Architecture** - _A more technical guide to all the modules and classes of the Awareness library_
   * [Data (`awareness.data`)](./Awareness-Architecture:-Data)
