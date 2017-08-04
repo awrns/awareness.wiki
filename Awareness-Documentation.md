@@ -15,7 +15,7 @@ You've found the Awareness Documentation pages. Right now they're still under co
   * [Component (`awareness.component`)](./Awareness-API:-Component)
   * [Operator (`awareness.operator`)](./Awareness-API:-Operator)
 
-**Advanced Software Configuration** - _Extending and customizing the low-level functionality of Awareness to fit your platform_
+**Advanced Software Configuration** - _Subclassing and replacing the low-level functionality of Awareness to fit your needs_
   * [Backend (`awareness.backend`)](./Advanced-Software-Configuration:-Backend)
   * [Algorithm (`awareness.algorithm`)](./Advanced-Software-Configuration:-Algorithm)
 
