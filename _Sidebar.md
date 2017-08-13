@@ -1,10 +1,10 @@
-**Awareness Theory** - _An introduction to the reasoning and terminology behind the elements of the Awareness system_
-  * [_Introduction_](./Awareness-Theory:-Introduction)
-  * [Data](./Awareness-Theory:-Data)
-  * [Component](./Awareness-Theory:-Component)
-  * [Operator](./Awareness-Theory:-Operator)
-  * [Algorithm](./Awareness-Theory:-Algorithm)
-  * [Factory](./Awareness-Theory:-Factory)
+**Awareness Theory** - _An explanation of the reasoning and terminology behind the elements of the Awareness system_
+  * [Problems](./Awareness-Theory:-Problems)
+  * [An abstraction for computation](./Awareness-Theory:-An-abstraction-for-computation)
+  * [Assembling chains of computational components](./Awareness-Theory:-Assembling-chains-of-computational-components)
+  * [A technique for chain assembly on a network](./Awareness-Theory:-A-technique-for-chain-assembly-on-a-network)
+  * [Fabricating components automatically with learning](./Awareness-Theory:-Fabricating-components-automatically-with-learning)
+  * [A step back: Awareness terminology](./Awareness-Theory:-A-step-back:-Awareness-terminology)
 
 **Awareness API Basics** - _Documentation of the most commonly-used features in the Awareness Python API_
   * [Data (`awareness.data`)](./Awareness-API:-Data)
