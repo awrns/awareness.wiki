@@ -5,6 +5,8 @@ You've found the Awareness Documentation pages. Right now they're still under co
 # Contents
 
 **Awareness Theory** - _An introduction to the reasoning and terminology behind the elements of the Awareness system_
+  * [Introduction](./Awareness-Theory:-Introduction)
+
   * [Data](./Awareness-Theory:-Data)
   * [Component](./Awareness-Theory:-Component)
   * [Operator](./Awareness-Theory:-Operator)
