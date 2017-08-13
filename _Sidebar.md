@@ -1,4 +1,5 @@
 **Awareness Theory** - _An introduction to the reasoning and terminology behind the elements of the Awareness system_
+  * [_Introduction_](./Awareness-Theory:-Introduction)
   * [Data](./Awareness-Theory:-Data)
   * [Component](./Awareness-Theory:-Component)
   * [Operator](./Awareness-Theory:-Operator)
